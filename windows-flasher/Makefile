@@ -21,6 +21,7 @@ ZIP_OUT := $(OUT_DIR)/ZTE-BootWeb-Windows刷机工具.zip
 EMBED_DEPS := zx_recv \
 	$(BOOTWEB_DIR)/bootweb.uImage \
 	$(BOOTWEB_DIR)/bootweb-g7615.uImage \
+	$(BOOTWEB_DIR)/bootweb-g7615av5.uImage \
 	$(BOOTWEB_DIR)/ctl/zx_bootweb_ctl \
 	gen_embed.py
 
